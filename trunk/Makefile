@@ -63,9 +63,9 @@ define Package/i2pd/description
 endef
 
 define Package/i2pd/conffiles
-/etc/i2pd.conf
-/etc/i2pd_tunnels.conf
-/etc/i2pd_tunnels.d/*
+/etc/i2pd/i2pd.conf
+/etc/i2pd/tunnels.conf
+/etc/i2pd/tunnels.d/*
 endef
 
 define Package/i2pd/install
